@@ -4,6 +4,8 @@
 
 DevCore is an agentic software delivery system for small product teams, founders, and developers who want to go from request -> plan -> approval -> code -> pull request with less manual coordination.
 
+**Demo:** [a recorded run, before and after](docs/local-demo/devcore-demo.mp4) · [running it locally](docs/local-demo/README.md)
+
 ## What It Does
 
 DevCore runs a full delivery workflow instead of stopping at code generation:
