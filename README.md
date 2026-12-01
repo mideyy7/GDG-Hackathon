@@ -81,4 +81,4 @@ example environment files, see [docs/local-demo](docs/local-demo/README.md).
 
 ## Team
 
-Built at the Google Developer Group AI Hackathon by Ayomide Ojediran (lead), Ern Qi Teng, Fidel and Leena.
+Built at the Google Developer Group AI Hackathon by Ayomide Ojediran, Ern Qi Teng, Fidel Ehirim and Leena Dany.
